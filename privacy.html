@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anprobe – Datenschutzhinweis</title>
+<style>
+  body { font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; color: #1c1b1a; background: #f6f3ee; margin: 0; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-family: "New York", Georgia, serif; font-weight: 600; font-size: 30px; margin: 0 0 4px; }
+  h2 { font-family: "New York", Georgia, serif; font-weight: 600; font-size: 22px; margin: 40px 0 8px; padding-top: 16px; border-top: 1px solid #e6e0d7; }
+  h3 { font-size: 16px; margin: 20px 0 4px; }
+  .meta { color: #6b645c; font-size: 14px; }
+  a { color: #9c7a56; }
+  ul { padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Anprobe – Datenschutzhinweis</h1>
+<p class="meta">Stand: 10.12.2026 · App: Anprobe (iOS, Testversion über TestFlight)</p>
+
+<h3>Anbieter und Kontakt</h3>
+<p>Murat Bayindir · E-Mail: <a href="mailto:mb@xaion-tech.com">mb@xaion-tech.com</a></p>
+
+<h3>Was die App macht</h3>
+<p>Anprobe erzeugt aus einem Foto von dir und dem Bild eines Kleidungsstücks aus einem Online-Shop ein KI-generiertes Bild, auf dem du das Kleidungsstück trägst. Die App ist für Personen ab 18 Jahren gedacht; du bestätigst beim Einrichten, dass du nur Fotos von dir selbst verwendest.</p>
+
+<h2>Welche Daten verarbeitet werden</h2>
+
+<h3>Auf deinem Gerät</h3>
+<p>Deine Fotos, die Artikelbilder, deine Wünsche (z. B. „in Größe M, lockerer“) und die fertigen Anproben werden nur auf deinem iPhone gespeichert (geschützter App-Speicher). Es gibt keine Benutzerkonten, keinen Login und keine Cloud-Synchronisierung durch uns. Unter Einstellungen → „Alle lokalen Daten löschen“ entfernst du alles; das Löschen der App entfernt ebenfalls alle lokalen Daten.</p>
+
+<h3>Was für eine Anprobe an unseren Server geht</h3>
+<p>Für eine Anprobe sendet die App an unseren Server (betrieben auf Cloudflare Workers, EU/weltweites Netz):</p>
+<ul>
+  <li>dein Foto, verkleinert und ohne Metadaten (die App entfernt EXIF-Daten wie Standort und Kamera vor dem Senden; der Server entfernt sie zusätzlich),</li>
+  <li>das Artikelbild (aus dem Shop-Link, aus Safari geteilt oder dein Screenshot) und, falls vorhanden, den Artikelnamen,</li>
+  <li>deinen optionalen Wunschtext,</li>
+  <li>eine zufällige Installations-ID (siehe Tageslimit).</li>
+</ul>
+<p>Unser Server leitet Foto, Artikelbild und Text an OpenAI (OpenAI Image API) weiter, um das Anprobe-Bild zu erzeugen, und gibt das Ergebnis an die App zurück. Wir speichern Fotos, Artikelbilder, Texte und Ergebnisse nicht über die Verarbeitung der jeweiligen Anfrage hinaus und protokollieren keine Bildinhalte, Links oder Texte. OpenAI verarbeitet die Daten nach seinen API-Bedingungen (laut OpenAI keine Nutzung zum Training; Aufbewahrung bis zu 30 Tage zur Missbrauchserkennung), auch in den USA. Zur Missbrauchserkennung sendet unser Server an OpenAI eine gehashte Form der Installations-ID, aus der sich dein Gerät nicht ermitteln lässt. Cloudflare verarbeitet als Hoster technisch bedingt Verbindungsdaten wie die IP-Adresse.</p>
+
+<h3>Produktlinks</h3>
+<p>Wenn du einen Shop-Link einfügst, ruft die App die Produktseite zuerst direkt von deinem iPhone ab (wie ein Browser) und lädt das Produktbild herunter. Klappt das nicht, versucht es unser Server. Beim Teilen aus Safari liest die Anprobe-Erweiterung Bild-Adresse und Titel aus der bereits geöffneten Seite; sie speichert nur diese Adressen kurzzeitig für die App, keine Bilder. Für die Datenverarbeitung durch den jeweiligen Shop gelten dessen Hinweise.</p>
+
+<h3>Tageslimit</h3>
+<p>Damit die Kosten begrenzt bleiben, gibt es ein Tageslimit pro Installation. Dafür erzeugt die App beim ersten Start eine zufällige Installations-ID (nicht aus Gerät oder Apple-ID abgeleitet) und sendet sie mit. Auf dem Server speichern wir nur einen Zähler pro Installations-ID und Tag sowie einen Gesamtzähler pro Tag; die Einträge werden nach 2 Tagen automatisch gelöscht.</p>
+
+<h3>Beispielmodus</h3>
+<p>Im Beispielmodus (Einstellungen) zeigt die App ein eingebautes Beispielbild; dabei wird nichts an uns gesendet.</p>
+
+<h3>Fotos sichern und teilen</h3>
+<p>„In Fotos sichern“ legt das Ergebnis in deiner Fotomediathek ab (nur Schreibzugriff, die App liest deine Mediathek nicht). „Teilen“ nutzt das iOS-Teilen-Menü; was du damit versendest, liegt bei dir.</p>
+
+<h3>Kein Tracking, keine Werbung</h3>
+<p>Die App enthält kein Tracking, keine Analyse-SDKs und keine Werbung. Daten werden nicht mit deiner Identität verknüpft. TestFlight-Feedback (Screenshots, Absturzberichte) erhalten wir über Apple, wenn du es aktiv sendest.</p>
+
+<h3>Rechtsgrundlage und deine Rechte</h3>
+<p>Rechtsgrundlage für die Verarbeitung einer Anprobe ist deine Anfrage (Art. 6 Abs. 1 lit. b DSGVO). Fotos von Personen sind personenbezogene Daten; deshalb darfst du nur Fotos von dir selbst verwenden. Du hast die Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch und Beschwerde bei einer Aufsichtsbehörde. Da wir keine Inhalte speichern, gibt es bei uns nichts zu berichtigen oder zu löschen; Anfragen an <a href="mailto:mb@xaion-tech.com">mb@xaion-tech.com</a>.</p>
+
+<h3>Hinweis</h3>
+<p>Alle Anprobe-Bilder sind KI-generiert. Passform, Farbe und Stoff können vom echten Artikel abweichen; die Bilder ersetzen keine echte Anprobe. Anfragen nach Nacktheit oder sexualisierten Darstellungen werden abgelehnt.</p>
+</main>
+</body>
+</html>
