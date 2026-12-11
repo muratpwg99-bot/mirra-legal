@@ -1,5 +1,5 @@
-# anprobe-legal
+# mirra-legal
 
-Public legal pages for the Anprobe iOS app (GitHub Pages).
+Public legal pages for the Mirra iOS app (GitHub Pages).
 
-- Datenschutzhinweis (de): https://muratpwg99-bot.github.io/anprobe-legal/privacy.html
+- Datenschutzhinweis (de): https://muratpwg99-bot.github.io/mirra-legal/privacy.html
