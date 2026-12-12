@@ -18,7 +18,7 @@
 <body>
 <main>
 <h1>Mirra – Datenschutzhinweis</h1>
-<p class="meta">Stand: 11.12.2026 · App: Mirra (iOS, Testversion über TestFlight)</p>
+<p class="meta">Stand: 12.12.2026 · App: Mirra (iOS, Testversion über TestFlight)</p>
 
 <h3>Anbieter und Kontakt</h3>
 <p>Murat Bayindir · E-Mail: <a href="mailto:mb@xaion-tech.com">mb@xaion-tech.com</a></p>
@@ -29,20 +29,20 @@
 <h2>Welche Daten verarbeitet werden</h2>
 
 <h3>Auf deinem Gerät</h3>
-<p>Deine Fotos, die Artikelbilder, deine Wünsche (z. B. „in Größe M, lockerer“) und die fertigen Anproben werden nur auf deinem iPhone gespeichert (geschützter App-Speicher). Es gibt keine Benutzerkonten, keinen Login und keine Cloud-Synchronisierung durch uns. Unter Einstellungen → „Alle lokalen Daten löschen“ entfernst du alles; das Löschen der App entfernt ebenfalls alle lokalen Daten.</p>
+<p>Deine Fotos, die Artikelbilder mit dem Shop-Link, deine Wünsche (z. B. „in Größe M, lockerer“), dein optionales Körperprofil und die fertigen Anproben werden nur auf deinem iPhone gespeichert (geschützter App-Speicher). Dein letztes Foto behält die App auf dem Gerät, damit die nächste Anprobe nur noch einen Link braucht; unter Einstellungen → „Foto &amp; Teilen“ kannst du das abschalten oder das Foto löschen. Es gibt keine Benutzerkonten, keinen Login und keine Cloud-Synchronisierung durch uns. Unter Einstellungen → „Alle lokalen Daten löschen“ entfernst du alles; das Löschen der App entfernt ebenfalls alle lokalen Daten.</p>
 
 <h3>Was für eine Anprobe an unseren Server geht</h3>
 <p>Für eine Anprobe sendet die App an unseren Server (betrieben auf Cloudflare Workers, EU/weltweites Netz):</p>
 <ul>
   <li>dein Foto, verkleinert und ohne Metadaten (die App entfernt EXIF-Daten wie Standort und Kamera vor dem Senden; der Server entfernt sie zusätzlich),</li>
-  <li>das Artikelbild (aus dem Shop-Link, aus Safari geteilt oder dein Screenshot) und, falls vorhanden, den Artikelnamen,</li>
+  <li>das Artikelbild (von der Produktseite deines eingefügten oder geteilten Links oder dein Screenshot) und, falls vorhanden, den Artikelnamen, nicht aber den Link selbst,</li>
   <li>deinen optionalen Wunschtext,</li>
   <li>eine zufällige Installations-ID (siehe Tageslimit).</li>
 </ul>
 <p>Unser Server leitet Foto, Artikelbild und Text an OpenAI (OpenAI Image API) weiter, um das Anprobe-Bild zu erzeugen, und gibt das Ergebnis an die App zurück. Wir speichern Fotos, Artikelbilder, Texte und Ergebnisse nicht über die Verarbeitung der jeweiligen Anfrage hinaus und protokollieren keine Bildinhalte, Links oder Texte. OpenAI verarbeitet die Daten nach seinen API-Bedingungen (laut OpenAI keine Nutzung zum Training; Aufbewahrung bis zu 30 Tage zur Missbrauchserkennung), auch in den USA. Zur Missbrauchserkennung sendet unser Server an OpenAI eine gehashte Form der Installations-ID, aus der sich dein Gerät nicht ermitteln lässt. Cloudflare verarbeitet als Hoster technisch bedingt Verbindungsdaten wie die IP-Adresse.</p>
 
 <h3>Produktlinks</h3>
-<p>Wenn du einen Shop-Link einfügst, ruft die App die Produktseite zuerst direkt von deinem iPhone ab (wie ein Browser) und lädt das Produktbild herunter. Klappt das nicht, versucht es unser Server. Beim Teilen aus Safari liest die Anprobe-Erweiterung Bild-Adresse und Titel aus der bereits geöffneten Seite; sie speichert nur diese Adressen kurzzeitig für die App, keine Bilder. Für die Datenverarbeitung durch den jeweiligen Shop gelten dessen Hinweise.</p>
+<p>Wenn du einen Shop-Link einfügst oder über das Teilen-Menü an Mirra gibst, ruft dein iPhone genau diese eine Produktseite direkt beim Shop auf (so wie dein Browser, mit der normalen Kennung des Geräts plus dem App-Namen) und lädt das Produktbild herunter. Der Link und die Seite gehen nicht an unseren Server; der Server erhält nur das ausgewählte Produktbild für die Anprobe. Wir umgehen keine Zugangssperren oder Bot-Prüfungen: Lässt ein Shop das Laden nicht zu, bietet die App den Screenshot-Weg an. Beim Teilen aus Safari liest die Mirra-Erweiterung Bild-Adressen, Titel, Preis und Größen aus der bereits geöffneten Seite und übergibt sie der App; aus anderen Apps übernimmt sie nur den Link. In Testversionen ohne App-Gruppe legt die Erweiterung den Link stattdessen in deine Zwischenablage, damit du ihn in Mirra einfügst. Für die Datenverarbeitung durch den jeweiligen Shop gelten dessen Hinweise.</p>
 
 <h3>Tageslimit</h3>
 <p>Damit die Kosten begrenzt bleiben, gibt es ein Tageslimit pro Installation. Dafür erzeugt die App beim ersten Start eine zufällige Installations-ID (nicht aus Gerät oder Apple-ID abgeleitet) und sendet sie mit. Auf dem Server speichern wir nur einen Zähler pro Installations-ID und Tag sowie einen Gesamtzähler pro Tag; die Einträge werden nach 2 Tagen automatisch gelöscht.</p>
@@ -51,7 +51,7 @@
 <p>Im Beispielmodus (Einstellungen) zeigt die App ein eingebautes Beispielbild; dabei wird nichts an uns gesendet.</p>
 
 <h3>Fotos sichern und teilen</h3>
-<p>„In Fotos sichern“ legt das Ergebnis in deiner Fotomediathek ab (nur Schreibzugriff, die App liest deine Mediathek nicht). „Teilen“ nutzt das iOS-Teilen-Menü; was du damit versendest, liegt bei dir.</p>
+<p>„In Fotos sichern“ legt das Ergebnis in deiner Fotomediathek ab (nur Schreibzugriff, die App liest deine Mediathek nicht). „Teilen“ nutzt das iOS-Teilen-Menü; was du damit versendest, liegt bei dir. Geteilte Bilder tragen einen kleinen Schriftzug „mit Mirra anprobiert“ (abschaltbar unter Einstellungen → „Foto &amp; Teilen“); gespeicherte Bilder bleiben ohne.</p>
 
 <h3>Kein Tracking, keine Werbung</h3>
 <p>Die App enthält kein Tracking, keine Analyse-SDKs und keine Werbung. Daten werden nicht mit deiner Identität verknüpft. TestFlight-Feedback (Screenshots, Absturzberichte) erhalten wir über Apple, wenn du es aktiv sendest.</p>
@@ -60,7 +60,7 @@
 <p>Rechtsgrundlage für die Verarbeitung einer Anprobe ist deine Anfrage (Art. 6 Abs. 1 lit. b DSGVO). Fotos von Personen sind personenbezogene Daten; deshalb darfst du nur Fotos von dir selbst verwenden. Du hast die Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch und Beschwerde bei einer Aufsichtsbehörde. Da wir keine Inhalte speichern, gibt es bei uns nichts zu berichtigen oder zu löschen; Anfragen an <a href="mailto:mb@xaion-tech.com">mb@xaion-tech.com</a>.</p>
 
 <h3>Hinweis</h3>
-<p>Alle Anprobe-Bilder sind KI-generiert. Passform, Farbe und Stoff können vom echten Artikel abweichen; die Bilder ersetzen keine echte Anprobe. Anfragen nach Nacktheit oder sexualisierten Darstellungen werden abgelehnt.</p>
+<p>Alle Anprobe-Bilder sind KI-generiert. Passform, Farbe und Stoff können vom echten Artikel abweichen; die Bilder ersetzen keine echte Anprobe. Größenangaben zu einem Artikel zeigt die App nur so, wie der Shop sie auf der Seite nennt; eine Passform-Bewertung gibt es für verlinkte Artikel nicht. Anfragen nach Nacktheit oder sexualisierten Darstellungen werden abgelehnt.</p>
 </main>
 </body>
 </html>
